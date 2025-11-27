@@ -1,0 +1,117 @@
+.menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 30px;
+    width: 1350px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.logo-menu{
+    height: 30px;
+    width: 100px;
+}
+
+li{
+list-style-type: none;
+}
+
+li a{
+font-weight: bold;
+text-decoration: none;
+color: #000000;
+font-style: italic;    
+}
+
+.hr-menu{
+    width: 1000px;
+}
+
+.section-center{
+    display: flex;
+    justify-content: center;
+}
+
+.curso{
+height: 280px;
+width: 275px;
+border: 1px solid black;
+display: flex;
+align-items: center;
+flex-direction: column;
+padding: 25px;
+margin: 25px;
+border-radius: 05px;
+}
+
+.topicos-curso{
+    gap: 10px;
+}
+
+.btn-topicos{
+border: 1px solid black;
+border-radius: 15px;
+font-weight: bold;
+font-size: 10px;
+height: 25px;
+}
+
+.informacoes-curso{
+width: 280px;
+display: flex;
+justify-content: start;
+flex-direction: column;
+}
+
+.titulo-curso{
+font-size: large;
+font-weight: bold;
+}
+
+.carga-horaria-curso{
+display: flex;
+gap: 05px;
+}
+
+.horario-curso{
+    font-weight: bold;
+}
+
+.bi{
+color: #000000;
+font-size: 13px;
+display: flex;
+align-items: center;
+}
+
+.botoes-finais-curso{
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+.saiba-mais{
+background-color: aliceblue;
+border: 1px solid black;
+border-radius: 15px;
+color:orangered;
+border-color: orangered;
+padding: 5px;
+width: 175px;
+font-weight: bold;
+}
+
+.cancelar{
+background-color: orangered;
+border: 1px solid black;
+border-radius: 15px;
+color: white;
+border-color: orangered;
+padding: 5px;
+width: 175px;
+font-weight: bold;
+}
+
+
+
