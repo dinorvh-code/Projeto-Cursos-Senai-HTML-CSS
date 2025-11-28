@@ -1,3 +1,16 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: arial;
+    font-size: 15px;
+}
+
+footer{
+    background-color: #333333;
+    height: 100px;
+    width: 1350px;
+}
+
 .menu{
     display: flex;
     align-items: center;
@@ -21,7 +34,13 @@ li a{
 font-weight: bold;
 text-decoration: none;
 color: #000000;
-font-style: italic;    
+font-style: italic;  
+}
+
+.linha{
+    display: flex;
+    width: 1350px;
+    justify-content: center;
 }
 
 .hr-menu{
@@ -54,14 +73,17 @@ border: 1px solid black;
 border-radius: 15px;
 font-weight: bold;
 font-size: 10px;
-height: 25px;
+padding: 05px;
 }
 
 .informacoes-curso{
-width: 280px;
 display: flex;
-justify-content: start;
 flex-direction: column;
+justify-content: left;
+margin: 35px;
+gap: 10px;
+width: 275px;
+height: 280px;
 }
 
 .titulo-curso{
@@ -95,23 +117,20 @@ gap: 15px;
 background-color: aliceblue;
 border: 1px solid black;
 border-radius: 15px;
-color:orangered;
-border-color: orangered;
+color: #ff0000;
+border-color: #ff0000;
 padding: 5px;
 width: 175px;
 font-weight: bold;
 }
 
 .cancelar{
-background-color: orangered;
+background-color: #ff0000;
 border: 1px solid black;
 border-radius: 15px;
 color: white;
-border-color: orangered;
+border-color: #ff0000;
 padding: 5px;
 width: 175px;
 font-weight: bold;
 }
-
-
-
